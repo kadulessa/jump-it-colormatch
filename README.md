@@ -30,7 +30,7 @@ A medição por câmera é aproximada e não substitui um colorímetro profissio
 
 ## Privacidade
 
-O programa pergunta antes de coletar qualquer coisa. Se você aceitar, a cada calibração são enviados à Jump IT: versão do programa e do Windows, modelo e resolução dos monitores, nome da câmera, opções usadas e o resultado da medição. Nunca seu nome, seus arquivos ou imagens da câmera. Você pode desligar em **Mais ferramentas**.
+Na primeira vez que abre, o programa mostra a opção **Enviar dados técnicos das calibrações**, que já vem marcada. Desmarque se não quiser participar; nada é coletado antes de você clicar em **Continuar**. Com a opção marcada, a cada calibração são enviados à Jump IT: versão do programa e do Windows, modelo e resolução dos monitores, nome da câmera, opções usadas e o resultado da medição. Nunca seu nome, seus arquivos ou imagens da câmera. Você pode desligar em **Mais ferramentas**.
 
 Dúvidas ou pedido de exclusão: [abra uma solicitação aqui](https://github.com/kadulessa/jump-it-colormatch/issues).
 

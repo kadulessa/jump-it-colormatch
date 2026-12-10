@@ -12,6 +12,8 @@ Iguale as cores dos seus monitores no Windows usando uma câmera, e controle bri
 
 Se o Windows mostrar **"O Windows protegeu o computador"** (o arquivo não tem assinatura digital), clique em **Mais informações** e em **Executar assim mesmo**.
 
+**Atualizações:** quando houver versão nova, o programa mostra o botão **Atualizar agora** e faz o resto sozinho.
+
 ## O que ele faz
 
 - **Calibração com câmera:** deixa as cores de dois ou mais monitores parecidas.
@@ -45,7 +47,7 @@ Dúvidas ou pedido de exclusão: [abra uma solicitação aqui](https://github.co
 
 Match the colors of your monitors on Windows using a camera, and control screen brightness and colors in one place. The app is available in English (button at the top).
 
-**Download:** open the [latest release](https://github.com/kadulessa/jump-it-colormatch/releases/latest) and get **JumpIT-ColorMatch.exe**. No installation needed. If Windows shows "Windows protected your PC" (the file isn't digitally signed), click **More info** > **Run anyway**.
+**Download:** open the [latest release](https://github.com/kadulessa/jump-it-colormatch/releases/latest) and get **JumpIT-ColorMatch.exe**. No installation needed. If Windows shows "Windows protected your PC" (the file isn't digitally signed), click **More info** > **Run anyway**. When a new version is out, the app shows an **Update now** button and does the rest.
 
 You need 2 or more monitors and a camera. Camera measurement is approximate and doesn't replace a professional colorimeter.
 

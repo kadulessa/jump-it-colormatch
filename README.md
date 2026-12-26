@@ -7,8 +7,9 @@ Iguale as cores dos seus monitores no Windows usando uma câmera, e controle bri
 ## Como baixar
 
 1. Abra a [página da versão mais recente](https://github.com/kadulessa/jump-it-colormatch/releases/latest).
-2. Em **Assets**, clique em **JumpIT-ColorMatch.exe**.
-3. Guarde o arquivo numa pasta definitiva (por exemplo, Documentos) e abra com dois cliques. Não precisa instalar nada.
+2. Em **Assets**, escolha uma das duas formas:
+   - **JumpIT-ColorMatch-Setup.exe**: instalador. Instala só para o seu usuário (sem pedir administrador), cria o atalho no Menu Iniciar e aparece em Configurações > Aplicativos para desinstalar.
+   - **JumpIT-ColorMatch.exe**: programa solto, sem instalar. Guarde numa pasta definitiva (por exemplo, Documentos) e abra com dois cliques.
 
 Se o Windows mostrar **"O Windows protegeu o computador"** (o arquivo não tem assinatura digital), clique em **Mais informações** e em **Executar assim mesmo**.
 
@@ -47,7 +48,7 @@ Dúvidas ou pedido de exclusão: [abra uma solicitação aqui](https://github.co
 
 Match the colors of your monitors on Windows using a camera, and control screen brightness and colors in one place. The app is available in English (button at the top).
 
-**Download:** open the [latest release](https://github.com/kadulessa/jump-it-colormatch/releases/latest) and get **JumpIT-ColorMatch.exe**. No installation needed. If Windows shows "Windows protected your PC" (the file isn't digitally signed), click **More info** > **Run anyway**. When a new version is out, the app shows an **Update now** button and does the rest.
+**Download:** open the [latest release](https://github.com/kadulessa/jump-it-colormatch/releases/latest) and get **JumpIT-ColorMatch-Setup.exe** (installer, per-user, no administrator needed, uninstall from Settings > Apps) or the standalone **JumpIT-ColorMatch.exe** (no installation). If Windows shows "Windows protected your PC" (the file isn't digitally signed), click **More info** > **Run anyway**. When a new version is out, the app shows an **Update now** button and does the rest.
 
 You need 2 or more monitors and a camera. Camera measurement is approximate and doesn't replace a professional colorimeter.
 
